@@ -1,0 +1,18 @@
+@use "../abstracts" as *;
+@use "../base" as *;
+
+.footer_wrapper{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3.5rem;
+    height: 30vh;
+}
+
+.footer_wrapper footer{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}

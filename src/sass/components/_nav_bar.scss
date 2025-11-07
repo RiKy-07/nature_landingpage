@@ -1,0 +1,17 @@
+@use "../abstracts" as *;
+@use "../base" as *;
+
+.nav_bar{
+    text-transform: uppercase;
+}
+.nav_bar ul{
+    display: flex;
+    align-items: center;
+    font-size: 1.2rem;
+    gap: 2rem;
+    color: $black;
+}
+
+.nav_bar a{
+    color: $black;
+}

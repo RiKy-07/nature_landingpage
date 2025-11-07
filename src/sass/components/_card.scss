@@ -1,0 +1,37 @@
+@use "../abstracts" as *;
+@use "../base" as *;
+
+.card{
+    display: flex;
+    flex-direction: column;
+}
+
+.card_size{
+    width: 18rem;
+    height: 14rem;
+    background-color: $white;
+}
+
+.card_image{
+    background-image: url("../../assets/image/card.jpg");
+    background-position-x: right;
+    background-position-y: center;
+    background-size: cover;
+}
+
+.card_content{
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    //  width: 288px;
+    // height: 224px;
+    // padding: 100px;
+}
+
+.card_content_description{
+    margin-top: 1.5rem;
+    // display: inline-block;
+    text-align: center;
+}

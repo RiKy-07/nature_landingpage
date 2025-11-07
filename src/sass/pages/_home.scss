@@ -1,0 +1,164 @@
+@use "../abstracts" as *;
+@use "../base/" as *;
+
+.section1_wrapper{
+    height: 100vh;
+    padding: 16px;
+    justify-content: center;
+        
+}
+
+.section1_wrapper main{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    text-transform: uppercase;
+    background-image: url("../../assets/image/hero_banner.jpg");
+    background-size: cover;
+}
+.section1_wrapper main .content_container_wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+                div{
+                    text-align: center;
+                    display: flex;
+                    align-items: center;
+                    flex-direction: column;
+                h1{
+                    color: $davys-gray;
+                    font-family: "Poppins SemiBold";
+                    font-size: 5rem;
+                    letter-spacing: 0.5rem;
+                }
+                p{
+                    color: $black;
+                    font-family: "Poppins Light";
+                    font-size: 1.8rem;
+                }
+            }
+}
+
+
+.section2_wrapper{
+    background-color: $platinum;
+    padding: 8rem 0;
+    .card_container{
+        display: flex;
+        gap: 3rem;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+.section2_wrapper .section2_title{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 2rem;
+
+    h2{
+        font-size: 1.8rem;
+        text-transform: uppercase;
+        color: $davys-gray;
+        font-weight: 400;
+    }
+}
+
+
+.section3_wrapper{
+    display: flex;
+    background-color: $white;
+    width: 100%;
+    height: 100vh;
+}
+
+.section3_wrapper .image_about_container{
+    background-image: url("../../assets/image/about.jpg");
+    background-size: cover;
+}
+
+.about_container{
+    width: 50%;
+    height: 100%;
+}
+
+.about_text_container{
+    height: 100%;
+    // border: 1px solid black;
+    // align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    .about_text_header{
+        color: $davys-gray;
+        font-size: 2.5rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-transform: uppercase;
+    }
+    .about_text_description{
+        margin-top: 2rem;
+        padding: 0 10rem;
+        color: $gray;
+        font-size: 1.2rem;
+        display: flex;
+        // border: 1px solid black;
+    }
+}
+
+.section4_wrapper{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.subscribe_container{
+    background-color: $platinum;
+    padding: 8rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.subscribe_title{
+    text-align: center;
+    padding-bottom: 2rem;
+    h2{
+        color: $davys-gray;
+        text-transform: uppercase;
+        font-size: 2.2rem;   
+        font-family: "Poppins ExtraLight";
+    }
+    p{
+        font-size: 1.3rem;
+        font-family: "Poppins Light";
+    }
+}
+
+.form_container{
+    form{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.form_container form input{
+    width: 100%;
+    height: 3.5rem;
+    border: 1px solid $davys-gray;
+    font-size: 1.2rem;
+    color: $gray;
+    padding: 0 1rem;
+    margin-bottom: 1rem;
+}
+
+.form_container form input::placeholder{
+    font-family: "Poppins Regular";
+}

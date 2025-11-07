@@ -1,0 +1,26 @@
+@use "../abstracts" as *;
+@use "../base" as *;
+
+
+.social_network ul{
+    display: flex;
+    column-gap: 1rem;
+}
+
+.social_network li{
+    background-color: $davys-gray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+}
+
+.social_network_icon{
+        font-size: 1.1rem;
+        color: $white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+}
